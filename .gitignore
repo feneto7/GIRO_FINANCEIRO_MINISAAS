@@ -1,41 +1,46 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
 node_modules/
-
-# Expo
 .expo/
 dist/
-web-build/
-expo-env.d.ts
-
-# Native
-.kotlin/
-*.orig.*
+npm-debug.*
 *.jks
 *.p8
 *.p12
 *.key
 *.mobileprovision
-
-# Metro
-.metro-health-check*
-
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
-
-# macOS
+*.orig.*
+veda
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 .DS_Store
 *.pem
-
-# local env files
-.env*.local
-
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+ios/build/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/.gradle/
+android/app/src/main/assets/
+android/app/src/main/res/drawable-*/
+android/app/src/main/res/raw/
+ios/Pods/
+ios/build/
+ios/*.xcworkspace
+ios/Podfile.lock
+android/app/src/main/res/raw/
+android/app/src/main/res/drawable-*/
+android/app/src/main/res/raw/
+android/app/src/main/res/drawable-*/
+coverage/
+jest/
+*.log
+.eslintcache
